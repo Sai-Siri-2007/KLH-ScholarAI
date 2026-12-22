@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+pdfplumber
+scikit-learn
+numpy
+google-genai
+python-dotenv
